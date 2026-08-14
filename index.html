@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SadaBelle Sweets LLC</title>
+  <meta name="description" content="SadaBelle Sweets LLC — homemade specialty desserts made with love.">
+  <style>
+    :root{--berry:#7a3e4d;--pink:#e9788a;--blush:#fff4f6;--cream:#fffaf6;--gold:#b38a58;--text:#2c2325;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:var(--cream);line-height:1.6}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid #ead9dd}
+    .nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--berry)}
+    .brand img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+    .navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:var(--berry);text-decoration:none;font-weight:700;font-size:.95rem}
+    .hero{background:linear-gradient(135deg,var(--blush),#fff);padding:70px 20px}
+    .hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+    .hero h1{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.05;color:var(--berry);margin:0 0 16px}
+    .hero p{font-size:1.15rem;max-width:640px;margin:0 0 24px}
+    .tagline{color:var(--gold);font-weight:800;letter-spacing:.03em;text-transform:uppercase;font-size:.9rem;margin-bottom:12px}
+    .hero img{width:100%;max-width:420px;display:block;margin:auto;border-radius:50%;box-shadow:0 18px 45px rgba(122,62,77,.18);border:6px solid white}
+    .btns{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:800}
+    .btn-primary{background:var(--berry);color:white}.btn-secondary{border:2px solid var(--berry);color:var(--berry);background:white}
+    section{padding:64px 20px}.wrap{max-width:1100px;margin:auto}
+    h2{color:var(--berry);font-size:2rem;margin-top:0;text-align:center}
+    .lead{text-align:center;max-width:720px;margin:0 auto 34px;color:#5b4a4f}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .card{background:white;border:1px solid #ecdde1;border-radius:20px;padding:24px;box-shadow:0 10px 28px rgba(122,62,77,.07)}
+    .card h3{color:var(--berry);margin-top:0}.price{display:inline-block;margin-top:10px;color:var(--gold);font-weight:900;font-size:1.15rem}
+    .note{font-size:.9rem;color:#6f6064;margin-top:8px}.about{background:white}
+    .about-box{max-width:850px;margin:auto;background:var(--blush);border-radius:24px;padding:34px;border:1px solid #efd9df}
+    .order{background:var(--berry);color:white}.order h2{color:white}.order .lead{color:#f9e9ed}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:22px}
+    .step strong{display:block;color:#ffd7df;margin-bottom:6px}
+    footer{background:#24191c;color:#f8e9ed;text-align:center;padding:26px 20px}
+    @media (max-width:800px){.hero-inner,.grid,.steps{grid-template-columns:1fr}.nav{align-items:flex-start}.navlinks{gap:10px}.hero{text-align:center}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="brand"><img src="sadabelle-logo.jpeg" alt="SadaBelle Sweets logo"><span>SadaBelle Sweets LLC</span></div>
+    <nav class="navlinks"><a href="#menu">Menu</a><a href="#about">About</a><a href="#order">How to Order</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="tagline">Homemade with Love • Sweetness Made Special</div>
+      <h1>Sweet treats made for memorable moments.</h1>
+      <p>SadaBelle Sweets LLC creates specialty mini cheesecakes, banana pudding cups, cupcakes, and pound cakes for celebrations, gatherings, gifts, and everyday cravings.</p>
+      <div class="btns"><a class="btn btn-primary" href="#menu">View Menu</a><a class="btn btn-secondary" href="#order">Order Information</a></div>
+    </div>
+    <div><img src="sadabelle-logo.jpeg" alt="SadaBelle Sweets LLC logo"></div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <h2>Featured Menu</h2>
+    <p class="lead">Specialty desserts prepared in small batches. Prices below reflect your current working prices and can be updated anytime.</p>
+    <div class="grid">
+      <article class="card"><h3>Strawberry Crunch Mini Cheesecakes</h3><p>Creamy mini cheesecakes finished with strawberry crunch flavor and a sweet strawberry-inspired topping.</p><span class="price">$45 / dozen</span></article>
+      <article class="card"><h3>Biscoff Mini Cheesecakes</h3><p>Rich cheesecake paired with Biscoff cookie flavor and creamy Biscoff topping.</p><span class="price">$45 / dozen</span></article>
+      <article class="card"><h3>Peach Cobbler Mini Cheesecakes</h3><p>A dessert mash-up featuring creamy cheesecake and warm peach cobbler-inspired flavor.</p><span class="price">$45 / dozen</span></article>
+      <article class="card"><h3>Mini Banana Pudding Cups</h3><p>Classic banana pudding flavor in individual dessert cups, perfect for parties and events.</p><span class="price">$35 / dozen</span></article>
+      <article class="card"><h3>Specialty Cupcakes</h3><p>Flavors include Strawberry Crunch, Lemon, and Banana Pudding.</p><span class="price">Pricing coming soon</span></article>
+      <article class="card"><h3>Whole Pound Cakes</h3><p>Homemade pound cakes for family gatherings, celebrations, and sweet gifts.</p><span class="price">Pricing coming soon</span></article>
+    </div>
+    <p class="note" style="text-align:center;margin-top:22px">Availability and pricing may vary for custom or specialty orders.</p>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <h2>About SadaBelle Sweets</h2>
+    <div class="about-box">
+      <p>SadaBelle Sweets LLC is a growing dessert business built around homemade flavor, thoughtful presentation, and warm customer service. Every order is prepared with care, whether it is for a birthday, shower, graduation, workplace event, holiday gathering, or simply because someone deserves something sweet.</p>
+      <p>The goal is simple: create desserts that look beautiful, taste memorable, and make every occasion feel a little more special.</p>
+    </div>
+  </div>
+</section>
+
+<section id="order" class="order">
+  <div class="wrap">
+    <h2>How to Order</h2>
+    <p class="lead">For orders and dessert inquiries, email <a href="mailto:sadabellesweets@gmail.com" style="color:white;font-weight:800">sadabellesweets@gmail.com</a>.</p>
+    <div class="steps">
+      <div class="step"><strong>1. Choose your treats</strong>Select your dessert, flavor, quantity, and preferred pickup date.</div>
+      <div class="step"><strong>2. Confirm your order</strong>Provide your event details and receive your order total, deposit amount, and pickup information.</div>
+      <div class="step"><strong>3. Enjoy something sweet</strong>Pick up your order at the confirmed time and follow any refrigeration or storage instructions provided.</div>
+    </div>
+    <div style="text-align:center;margin-top:28px">
+      <a class="btn" href="mailto:sadabellesweets@gmail.com?subject=SadaBelle%20Sweets%20Order%20Inquiry" style="background:white;color:#7a3e4d">Email Us to Order</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><strong>SadaBelle Sweets LLC</strong><br>Homemade with Love • Sweetness Made Special<br><a href="mailto:sadabellesweets@gmail.com" style="color:#ffd7df">sadabellesweets@gmail.com</a></footer>
+</body>
+</html>
